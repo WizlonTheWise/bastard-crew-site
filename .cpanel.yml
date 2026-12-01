@@ -7,3 +7,4 @@ deployment:
     - /bin/cp styles.css $DEPLOYPATH
     - /bin/cp script.js $DEPLOYPATH
     - /bin/cp -R assets $DEPLOYPATH
+    - /bin/cp -R imperium-maledictum $DEPLOYPATH
