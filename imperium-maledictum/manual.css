@@ -5,3 +5,13 @@
 @media(min-width:900px){.brand-secondary{display:inline;font-size:inherit}.layout{display:grid;grid-template-columns:260px minmax(0,1fr)}.sidebar{border-right:1px solid var(--ink);border-bottom:0;padding:1.5rem .75rem}.page-menu{position:sticky;top:1rem;max-height:calc(100vh - 2rem);overflow:auto}.page-menu nav{grid-template-columns:1fr}.page-menu>summary{font-size:.875rem}main{padding:2.5rem clamp(1.5rem,4vw,4rem) 4rem;max-width:1000px}.rule>summary small{display:inline;margin-left:1rem}.masthead{min-height:80px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 @media print{.masthead,.sidebar,.contents,.controls,.sequence,.skip,footer,.source a{display:none!important}.layout{display:block}main{padding:0;max-width:none}h1{font-size:28pt;max-width:none}.rule{break-inside:auto}.rule>summary{break-after:avoid;list-style:none;font-size:14pt}.rule::details-content{content-visibility:visible!important;display:block!important}.rule-body{display:block!important}table{font-size:10pt}.note,.example{background:transparent}.table-wrap{overflow:visible}.page-head{border-bottom:2px solid black}.source{font-size:9pt}a{color:inherit}tr{break-inside:avoid}}
+.screen-tools{border:1px solid var(--line);border-left:4px solid var(--blue);padding:1rem;margin:0 0 1.5rem;background:var(--soft)}
+.screen-tools label{display:block;font-weight:700;margin-bottom:.5rem}
+.search-row{display:flex;gap:.5rem}
+.search-row input{font:inherit;font-size:1rem;padding:.6rem;min-width:0;flex:1;width:100%;border:1px solid var(--muted);border-radius:0;background:#fff;color:var(--ink)}
+.search-row input:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+#table-count{font-size:.875rem;margin:.6rem 0 0;color:var(--muted)}
+body[data-page="gm-screen"] .rule-body td p{margin:.15rem 0 .75rem}
+body[data-page="gm-screen"] .rule-body td p:last-child{margin-bottom:0}
+body[data-page="gm-screen"] details[id^="critical-"] tbody th{width:18%;min-width:4rem}
+@media print{.screen-tools,#no-tables,.section-menu{display:none!important}}
